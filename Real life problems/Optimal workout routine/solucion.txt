@@ -1,0 +1,34 @@
+Resuelto en 2.93 [s]
+Solución óptima encontrada con valor 172.39
+DIA     RUTINA                                                          DOMINADAS       TIEMPO  FATIGA  
+1 Lun   Cardio + Dominadas(larga)                                       171             77      171.0   
+2 Mar   Tren inferior                                                   0               40      95.5    
+3 Mié   Tren superior + Dominadas                                       60              80      152.8   
+4 Jue   Tren inferior                                                   0               40      86.4    
+5 Vie   Tren superior + Dominadas                                       30              70      118.2   
+6 Sáb   Cardio                                                          0               20      59.1    
+7 Dom                                                                   0               0       29.5    
+
+8 Lun                                                                   0               0       14.8    
+9 Mar   Cardio + Dominadas(larga)                                       165             75      172.4   
+10 Mié  Cardio                                                          0               20      86.2    
+11 Jue  Tren superior + Dominadas                                       60              80      148.1   
+12 Vie  Tren inferior                                                   0               40      84.0    
+13 Sáb  Tren superior + Dominadas                                       60              80      147.0   
+14 Dom  Tren inferior                                                   0               40      83.5    
+
+15 Lun  Tren superior + Dominadas                                       60              80      146.8   
+16 Mar  Tren inferior                                                   0               40      83.4    
+17 Mié  Tren superior                                                   0               60      86.7    
+18 Jue                                                                  0               0       43.3    
+19 Vie  Cardio + Dominadas(larga)                                       147             69      168.7   
+20 Sáb  Tren inferior                                                   0               40      94.3    
+21 Dom  Cardio + Dominadas                                              108             56      155.2   
+
+22 Lun  Cardio                                                          0               20      77.6    
+23 Mar  Cardio + Dominadas(larga)                                       132             64      170.8   
+24 Mié  Tren inferior                                                   0               40      95.4    
+25 Jue  Tren superior + Dominadas                                       60              80      152.7   
+26 Vie  Tren inferior                                                   0               40      86.3    
+27 Sáb  Tren superior                                                   0               60      88.2    
+28 Dom                                                                  0               0       44.1 
