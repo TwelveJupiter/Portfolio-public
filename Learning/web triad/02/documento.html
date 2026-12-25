@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Apunte 2</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<style>
+  main { max-width: 820px; }
+  h1, h2, h3 { margin-top: 2rem; margin-bottom: 1rem; }
+  h1:first-child { margin-top: 0; }
+  pre code { font-size: .875rem; }
+  :not(pre) > code { background: var(--bs-tertiary-bg); padding: .1em .35em; border-radius: .25rem; }
+</style>
+</head>
+<body>
+<main class="container py-5">
+<h1>Apunte 2</h1>
+<h2>HTML</h2>
+<h3>Enlaces</h3>
+<p>Existen varios tipos de enlaces, que se manejan con <code>&lt;a href={link}&gt;{texto}&lt;/a&gt;</code></p>
+<div class="table-responsive"><table class="table table-striped table-bordered align-middle">
+<thead class="table-light">
+<tr>
+<th>link</th>
+<th>Significado</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="https://es.wikipedia.org/wiki/Chop_suey">https://es.wikipedia.org/wiki/Chop_suey</a></td>
+<td>URL absoluta, puede ser a cualquier sitio</td>
+</tr>
+<tr>
+<td>recetas/chapsui.html</td>
+<td>Ruta relativa a un archivo del sitio</td>
+</tr>
+<tr>
+<td>#preparacion</td>
+<td>Ancla. Salta a un id de la misma página</td>
+</tr>
+<tr>
+<td>mailto:<a href="mailto:hola@correo.com">hola@correo.com</a></td>
+<td>Abre el correo</td>
+</tr>
+<tr>
+<td>tel:+56912345678</td>
+<td>Llama al número en móvil</td>
+</tr>
+</tbody></table></div>
+<p>Ejemplo de ancla:
+<code>&lt;h2 id="preparacion"&gt;Preparación&lt;/h2&gt;</code></p>
+<p>Es importante que el texto del enlace tenga sentido por sí solo, es mejor "Receta de chapsui" que "Para ver receta de chapsui, haga click aquí"</p>
+<p>También se le puede agregar el atributo <code>target="_blank"</code>, que automáticamente abre el link en una nueva pestaña. Hay que usarlo solo cuando sea necesario, porque le quita al usuario la libertad y control</p>
+<h3>Imágenes</h3>
+<p>Para cargar imagenes se hace así</p>
+<pre class="bg-body-tertiary border rounded p-3"><code>&lt;img src="{ruta}"
+    alt="{descripcion}
+    width="{ancho}" height="{alto}""&gt;
+</code></pre>
+<div class="table-responsive"><table class="table table-striped table-bordered align-middle">
+<thead class="table-light">
+<tr>
+<th>Variable</th>
+<th>Significado</th>
+<th>Ejemplo</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>ruta</td>
+<td>ruta de la imagen</td>
+<td><code>../img/chapsui.jpg</code></td>
+</tr>
+<tr>
+<td>descripcion</td>
+<td>descripción de la imagen</td>
+<td>"Plato de chapsui"</td>
+</tr>
+<tr>
+<td>ancho y alto</td>
+<td>tamaño de la imagen original</td>
+<td>1080 720</td>
+</tr>
+</tbody></table></div>
+<p><strong>Importante</strong></p>
+<ul>
+<li><code>alt</code> describe lo que la imagen aporta. Si la imagen no carga, <code>alt</code> debe reemplazarla, igual que con los textos del enlace, es mejor </li>
+<li>Si la imagen es decorativa, es mejor usar <code>alt=""</code></li>
+<li><code>width</code> y <code>height</code> no fijan el tamaño visual, eso lo haría CSS. Estos atributos le dicen al navegador qué tamaño tiene que reservar para la imagen</li>
+</ul>
+
+</main>
+</body>
+</html>
