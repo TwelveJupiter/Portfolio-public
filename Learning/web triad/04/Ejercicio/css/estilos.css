@@ -1,0 +1,41 @@
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.lista {
+    background-color: #f4f4f4;
+}
+
+h1, h2 {
+    font-family: "Lucida Console", monospace; /*¿Por qué Lucida Consola no sirve?*/
+}
+
+ul li {
+    font-size: 20px;
+}
+
+.lista > li {
+    border-left: 2px solid black;
+}
+
+
+/*0, 0, 1*/
+a {
+    color: navy;
+}
+
+/*0, 1, 1*/
+.menu a{
+    color: orange;
+}
+
+/*0, 2, 1*/
+.menu a.activo {
+    color: red;
+}
+
+/*0, 2, 1*/
+.menu a:hover {
+    color: green;
+}
