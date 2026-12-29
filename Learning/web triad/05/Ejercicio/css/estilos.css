@@ -1,0 +1,48 @@
+body {
+    color: gray;
+    font-family: monospace;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+
+}
+
+/*0, 0, 1*/
+a {
+    color: navy;
+}
+
+/*0, 1, 1*/
+.menu a{
+    color: orange;
+}
+
+/*0, 2, 1*/
+.menu a.activo {
+    color: red;
+}
+
+/*0, 2, 1*/
+.menu a:hover {
+    color: green;
+}
+
+.tarjeta {
+    box-sizing: border-box; /*Sin esta línea mide 340px, con esta, 300px*/
+    width: 300px;
+    padding: 20px;
+    border: 2px solid black;
+    margin: 0px auto; /*?? No me enseñaste a centrar, dónde busco estas cosas o las memorizo?*/
+    margin-bottom: 24px;
+}
+
+
+.tarjeta a {
+    color: inherit;
+}
+
+.lista {
+    background-color: #f4f4f4;
+}
